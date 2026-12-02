@@ -1,0 +1,66 @@
+                                                   The Jenner System             09:15 Wednesday, December 2, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                Table of code by disease
+
+                                          code      disease
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |       1|       0|  Total
+                                          ---------+--------+--------+
+                                                 1 |     90 |      2 |     92
+                                                   |  45.00 |   1.00 |  46.00
+                                                   |  97.83 |   2.17 |
+                                                   |  90.00 |   2.00 |
+                                          ---------+--------+--------+
+                                                 0 |     10 |     98 |    108
+                                                   |   5.00 |  49.00 |  54.00
+                                                   |   9.26 |  90.74 |
+                                                   |  10.00 |  98.00 |
+                                          ---------+--------+--------+
+                                          Total         100      100      200
+                                                      50.00    50.00   100.00
+
+                                                   The Jenner System             09:15 Wednesday, December 2, 2026     2
+
+                                                   The FREQ Procedure
+
+                                                Table of code by disease
+
+                                          code      disease
+
+                                          Frequency|
+                                          Row Pct  |       1|       0|  Total
+                                          ---------+--------+--------+
+                                                 1 |     90 |      2 |     92
+                                                   |  97.83 |   2.17 |
+                                          ---------+--------+--------+
+                                                 0 |     10 |     98 |    108
+                                                   |   9.26 |  90.74 |
+                                          ---------+--------+--------+
+                                          Total         100      100      200
+
+                                                   The Jenner System             09:15 Wednesday, December 2, 2026     3
+
+                                              lr_    pretest_     pretest_     posttest_    posttest_
+       Obs    sens    spec    pospredvalue    pos      prob         odds          odds         prob        pappv
+
+        1      0.9    0.98       97.8261       45     0.00133    .001331771     0.059930     0.056541    0.056541
+
+                                                   The Jenner System             09:15 Wednesday, December 2, 2026     4
+
+                        pretest_     lr_    pretest_    posttest_    posttest_
+                 Obs      prob       pos      odds         odds         prob      pappv    sens    spec
+
+                  1       0.025     29.9    0.025641     0.76667      0.43396       .        .       .
+
+                                                   The Jenner System             09:15 Wednesday, December 2, 2026     5
+
+                        pretest_    lr_    pretest_    posttest_    posttest_
+                 Obs      prob      pos      odds         odds         prob      pappv    sens    spec
+
+                  1       0.025      32    0.025641     0.82051      0.45070       .        .       .
+

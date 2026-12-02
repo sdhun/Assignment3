@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_quiz3_likelihood_ratios",
+  "source_file": "quiz3.sas",
+  "source_blob_sha": "7c1d9f652ae2b215197e4bd5b2c4ae7ab0df27f0",
+  "source_commit": "35b5c27e77ebee28bcddba5e7656c537a5ea5d19",
+  "notes": "Quiz 3 script (2x2 PROC FREQ with WEIGHT, likelihood ratio and post-test probability DATA steps) byte-identical; only an obs cap autoexec added."
+}
